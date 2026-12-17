@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+  background: #f6f7f9;
+  font-synthesis: none;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: #b00020;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+main {
+  min-height: 100vh;
+}
+
+.header {
+  padding: 24px 32px 20px;
+  border-bottom: 1px solid #ddd;
+  background: white;
+}
+
+.header h1,
+.header p {
+  margin: 0;
+}
+
+.header h1 {
+  color: #e2001a;
+  font-size: 2rem;
+}
+
+.header p {
+  margin-top: 4px;
+  color: #666;
+}
+
+.header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.page {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 24px;
+}
+
+.listings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 24px;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 6%);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card button,
+.form button {
+  padding: 8px 12px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.card button + button {
+  margin-left: 8px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  max-width: 420px;
+}
+
+.form h2 {
+  margin-top: 0;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.error {
+  color: #b00020;
+  font-weight: 600;
+}
+
+/* Lab 9: who is logged in, in the header */
+.header nav {
+  align-items: center;
+}
+
+.header nav span {
+  color: #666;
+}
+
+.header nav button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #e2001a;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Log in, register: labels above inputs */
+.form > label:not(:has(input)) {
+  margin-bottom: 0;
+}
+
+.form > input {
+  margin-bottom: 16px;
+}
